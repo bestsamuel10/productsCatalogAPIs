@@ -1,0 +1,921 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\dtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\dtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|ProductiotCat.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productiotcat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|ProductiotCat.csproj|solutionrelative:productiotcat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\persistence\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\persistence\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\persistence\\productcatalogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\persistence\\productcatalogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\integrationtests\\testwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\integrationtests\\testwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\integrationtests\\productapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\integrationtests\\productapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\integrationtests\\orderapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\integrationtests\\orderapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\integrationtests\\categoryapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\integrationtests\\categoryapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\integrationtests\\apitestfixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\integrationtests\\apitestfixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\dtos\\ordercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\dtos\\ordercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\contributing.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:contributing.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.domain\\valueobjects\\sku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.domain\\valueobjects\\sku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.domain\\valueobjects\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.domain\\valueobjects\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\documentation\\swaggerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\documentation\\swaggerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\persistence\\configurations\\pictureconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\persistence\\configurations\\pictureconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.application\\commands\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.application\\commands\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\backgroundjobs\\orderprocessingjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\backgroundjobs\\orderprocessingjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\caching\\productcacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\caching\\productcacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\observability\\monitoring\\opentelemetryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\observability\\monitoring\\opentelemetryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\observability\\metrics\\prometheusmetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\observability\\metrics\\prometheusmetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\observability\\healthchecks\\healthcheckextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\observability\\healthchecks\\healthcheckextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\.github\\workflows\\ci-cd.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:.github\\workflows\\ci-cd.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\mocks\\fakeorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\mocks\\fakeorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\mocks\\fakecategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\mocks\\fakecategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\mocks\\fakeproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\mocks\\fakeproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\mocks\\fakeunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\mocks\\fakeunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\unittests\\categoryservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\unittests\\categoryservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\unittests\\orderservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\unittests\\orderservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.tests\\unittests\\productservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.tests\\unittests\\productservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\filters\\validationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\filters\\validationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\security\\authextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:security\\authextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\security\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:security\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\security\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:security\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.api\\filters\\apiexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.api\\filters\\apiexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\logging\\serilogconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\logging\\serilogconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\persistence\\configurations\\orderitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\persistence\\configurations\\orderitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\persistence\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\persistence\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|c:\\users\\hp\\source\\repos\\production-grade-c#-web-api\\productcatalog.infrastructure\\persistence\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A0B539-672F-4A9C-BA03-29C13271BE1F}|Production-Grade-C#-Web-API.csproj|solutionrelative:productcatalog.infrastructure\\persistence\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Production-Grade-C#-Web-API.csproj",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductiotCat.csproj",
+              "RelativeDocumentMoniker": "ProductiotCat.csproj",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductiotCat.csproj",
+              "RelativeToolTip": "ProductiotCat.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-13T04:34:17.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Program.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAtwEcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:02:49.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\CategoryCreateDto.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\DTOs\\CategoryCreateDto.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\CategoryCreateDto.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\DTOs\\CategoryCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:46:53.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\DTOs\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:06:01.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\Persistence\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\Persistence\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAowC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:52:43.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductCatalogDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\ProductCatalogDbContext.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\Persistence\\ProductCatalogDbContext.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\ProductCatalogDbContext.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\Persistence\\ProductCatalogDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:51:55.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TestWebApplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\IntegrationTests\\TestWebApplicationFactory.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\IntegrationTests\\TestWebApplicationFactory.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\IntegrationTests\\TestWebApplicationFactory.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\IntegrationTests\\TestWebApplicationFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:52:46.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductApiTests.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\IntegrationTests\\ProductApiTests.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\IntegrationTests\\ProductApiTests.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\IntegrationTests\\ProductApiTests.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\IntegrationTests\\ProductApiTests.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:55:07.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderApiTests.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\IntegrationTests\\OrderApiTests.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\IntegrationTests\\OrderApiTests.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\IntegrationTests\\OrderApiTests.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\IntegrationTests\\OrderApiTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:02:45.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryApiTests.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\IntegrationTests\\CategoryApiTests.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\IntegrationTests\\CategoryApiTests.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\IntegrationTests\\CategoryApiTests.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\IntegrationTests\\CategoryApiTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:03:27.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApiTestFixture.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\IntegrationTests\\ApiTestFixture.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\IntegrationTests\\ApiTestFixture.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\IntegrationTests\\ApiTestFixture.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\IntegrationTests\\ApiTestFixture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:52:26.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\ProductCreateDto.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\DTOs\\ProductCreateDto.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\ProductCreateDto.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\DTOs\\ProductCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:46:17.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\OrderDto.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\DTOs\\OrderDto.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\OrderDto.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\DTOs\\OrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:06:28.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\OrderCreateDto.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\DTOs\\OrderCreateDto.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\OrderCreateDto.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\DTOs\\OrderCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:47:19.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\DTOs\\CategoryDto.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\DTOs\\CategoryDto.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\DTOs\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:07:14.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:08:51.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CONTRIBUTING.md",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\CONTRIBUTING.md",
+              "RelativeDocumentMoniker": "CONTRIBUTING.md",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\CONTRIBUTING.md",
+              "RelativeToolTip": "CONTRIBUTING.md",
+              "ViewState": "AgIAABsAAAAAAAAAAAAswDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-13T04:51:14.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SKU.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Domain\\ValueObjects\\SKU.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Domain\\ValueObjects\\SKU.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Domain\\ValueObjects\\SKU.cs",
+              "RelativeToolTip": "ProductCatalog.Domain\\ValueObjects\\SKU.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T05:39:31.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Money.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Domain\\ValueObjects\\Money.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Domain\\ValueObjects\\Money.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Domain\\ValueObjects\\Money.cs",
+              "RelativeToolTip": "ProductCatalog.Domain\\ValueObjects\\Money.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T05:37:12.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\appsettings.json",
+              "RelativeToolTip": "ProductCatalog.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-13T05:27:28.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-13T04:34:42.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SwaggerExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Documentation\\SwaggerExtensions.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\Documentation\\SwaggerExtensions.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Documentation\\SwaggerExtensions.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\Documentation\\SwaggerExtensions.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwCYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T04:24:16.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PictureConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\Configurations\\PictureConfiguration.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\Persistence\\Configurations\\PictureConfiguration.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\Configurations\\PictureConfiguration.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\Persistence\\Configurations\\PictureConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:53:44.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:59:06.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAxwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:58:01.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:58:37.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateProductCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Application\\Commands\\CreateProductCommand.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Application\\Commands\\CreateProductCommand.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Application\\Commands\\CreateProductCommand.cs",
+              "RelativeToolTip": "ProductCatalog.Application\\Commands\\CreateProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:48:08.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderProcessingJob.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\BackgroundJobs\\OrderProcessingJob.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\BackgroundJobs\\OrderProcessingJob.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\BackgroundJobs\\OrderProcessingJob.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\BackgroundJobs\\OrderProcessingJob.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:30:56.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ProductCacheService.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Caching\\ProductCacheService.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\Caching\\ProductCacheService.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Caching\\ProductCacheService.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\Caching\\ProductCacheService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:29:27.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OpenTelemetryExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Observability\\Monitoring\\OpenTelemetryExtensions.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\Observability\\Monitoring\\OpenTelemetryExtensions.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Observability\\Monitoring\\OpenTelemetryExtensions.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\Observability\\Monitoring\\OpenTelemetryExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:24:25.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PrometheusMetrics.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Observability\\Metrics\\PrometheusMetrics.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\Observability\\Metrics\\PrometheusMetrics.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Observability\\Metrics\\PrometheusMetrics.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\Observability\\Metrics\\PrometheusMetrics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:23:42.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HealthCheckExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Observability\\HealthChecks\\HealthCheckExtensions.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\Observability\\HealthChecks\\HealthCheckExtensions.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Observability\\HealthChecks\\HealthCheckExtensions.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\Observability\\HealthChecks\\HealthCheckExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:23:03.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ci-cd.yml",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\.github\\workflows\\ci-cd.yml",
+              "RelativeDocumentMoniker": ".github\\workflows\\ci-cd.yml",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\.github\\workflows\\ci-cd.yml",
+              "RelativeToolTip": ".github\\workflows\\ci-cd.yml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-12-12T05:13:01.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-12-12T05:11:38.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-12T05:09:42.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FakeCategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\Mocks\\FakeCategoryRepository.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\Mocks\\FakeCategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\Mocks\\FakeCategoryRepository.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\Mocks\\FakeCategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:04:16.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FakeOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\Mocks\\FakeOrderRepository.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\Mocks\\FakeOrderRepository.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\Mocks\\FakeOrderRepository.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\Mocks\\FakeOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:03:49.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FakeProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\Mocks\\FakeProductRepository.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\Mocks\\FakeProductRepository.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\Mocks\\FakeProductRepository.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\Mocks\\FakeProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:56:58.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FakeUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\Mocks\\FakeUnitOfWork.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\Mocks\\FakeUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\Mocks\\FakeUnitOfWork.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\Mocks\\FakeUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:56:31.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CategoryServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\UnitTests\\CategoryServiceTests.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\UnitTests\\CategoryServiceTests.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\UnitTests\\CategoryServiceTests.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\UnitTests\\CategoryServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:54:32.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "OrderServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\UnitTests\\OrderServiceTests.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\UnitTests\\OrderServiceTests.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\UnitTests\\OrderServiceTests.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\UnitTests\\OrderServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:54:11.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ProductServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\UnitTests\\ProductServiceTests.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Tests\\UnitTests\\ProductServiceTests.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Tests\\UnitTests\\ProductServiceTests.cs",
+              "RelativeToolTip": "ProductCatalog.Tests\\UnitTests\\ProductServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:53:40.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ValidationFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Filters\\ValidationFilter.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\Filters\\ValidationFilter.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Filters\\ValidationFilter.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\Filters\\ValidationFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:21:35.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AuthExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\Security\\AuthExtensions.cs",
+              "RelativeDocumentMoniker": "Security\\AuthExtensions.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\Security\\AuthExtensions.cs",
+              "RelativeToolTip": "Security\\AuthExtensions.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:18:41.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\Security\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "Security\\JwtTokenGenerator.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\Security\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "Security\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:18:13.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\Security\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "Security\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\Security\\JwtSettings.cs",
+              "RelativeToolTip": "Security\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:11:41.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ApiExceptionFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Filters\\ApiExceptionFilter.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Api\\Filters\\ApiExceptionFilter.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Api\\Filters\\ApiExceptionFilter.cs",
+              "RelativeToolTip": "ProductCatalog.Api\\Filters\\ApiExceptionFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:07:42.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:01:36.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "SerilogConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Logging\\SerilogConfiguration.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\Logging\\SerilogConfiguration.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Logging\\SerilogConfiguration.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\Logging\\SerilogConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:00:59.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:59:36.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "OrderItemConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\Configurations\\OrderItemConfiguration.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\Persistence\\Configurations\\OrderItemConfiguration.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\Configurations\\OrderItemConfiguration.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\Persistence\\Configurations\\OrderItemConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:54:36.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "OrderConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\Configurations\\OrderConfiguration.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\Persistence\\Configurations\\OrderConfiguration.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\Configurations\\OrderConfiguration.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\Persistence\\Configurations\\OrderConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:54:09.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\Configurations\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "ProductCatalog.Infrastructure\\Persistence\\Configurations\\CategoryConfiguration.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\Production-Grade-C#-Web-API\\ProductCatalog.Infrastructure\\Persistence\\Configurations\\CategoryConfiguration.cs",
+              "RelativeToolTip": "ProductCatalog.Infrastructure\\Persistence\\Configurations\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:53:16.611Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

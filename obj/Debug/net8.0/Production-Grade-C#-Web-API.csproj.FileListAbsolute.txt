@@ -1,0 +1,8 @@
+C:\Users\Hp\source\repos\Production-Grade-C#-Web-API\obj\Debug\net8.0\Production-Grade-C#-Web-API.csproj.AssemblyReference.cache
+C:\Users\Hp\source\repos\Production-Grade-C#-Web-API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Hp\source\repos\Production-Grade-C#-Web-API\obj\Debug\net8.0\Production-Grade-C#-Web-API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\source\repos\Production-Grade-C#-Web-API\obj\Debug\net8.0\Production-Grade-C#-Web-API.AssemblyInfoInputs.cache
+C:\Users\Hp\source\repos\Production-Grade-C#-Web-API\obj\Debug\net8.0\Production-Grade-C#-Web-API.AssemblyInfo.cs
+C:\Users\Hp\source\repos\Production-Grade-C#-Web-API\obj\Debug\net8.0\Production-Grade-C#-Web-API.csproj.CoreCompileInputs.cache
+C:\Users\Hp\source\repos\Production-Grade-C#-Web-API\obj\Debug\net8.0\Production-Grade-C#-Web-API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Hp\source\repos\Production-Grade-C#-Web-API\obj\Debug\net8.0\Production-Grade-C#-Web-API.MvcApplicationPartsAssemblyInfo.cache

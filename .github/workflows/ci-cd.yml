@@ -1,0 +1,41 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v3
+      with:
+        dotnet-version: '8.0.x'
+
+    - name: Restore dependencies
+      run: dotnet restore ./Production-Grade-C#-Web-API.csproj
+
+    - name: Build
+      run: dotnet build ./Production-Grade-C#-Web-API.csproj --configuration Release --no-restore
+
+    - name: Run tests
+      run: dotnet test ./Production-Grade-C#-Web-API.csproj --no-build --verbosity normal
+
+    - name: Publish
+      run: dotnet publish ./Production-Grade-C#-Web-API.csproj -c Release -o ./publish
+
+    - name: Build Docker image
+      run: docker build -t productcatalog-api .
+
+    - name: Push Docker image to GitHub Container Registry
+      run: |
+        echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin
+        docker tag productcatalog-api ghcr.io/${{ github.repository }}/productcatalog-api:latest
+        docker push ghcr.io/${{ github.repository }}/productcatalog-api:latest
